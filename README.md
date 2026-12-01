@@ -377,6 +377,7 @@ Talk to (and be talked to by) AI coding assistants like Claude Code, Cursor and 
 | [Swifly](https://www.swifly.me/) | Cloud AI dictation and voice typing for macOS, Windows, and iPhone, with rewriting, translation, a personal dictionary, and reusable snippets. | Free Basic and paid plans; internet required; features vary by platform. |
 | [Yap](https://yapapp.cc) | On-device dictation for Mac and Windows (x64 and native Arm64): hold a key, speak, and the text is typed into any app, including terminals and AI coding agents like Claude Code, Codex and Cursor. Supports multilingual local speech recognition. | 本地识别的听写工具（Mac/Windows），隐私优先；免费试用后按月订阅 / Private, on-device; free days and a trial, then subscription |
 | [SayDart](https://saydart.com/) | AI voice dictation for Windows and macOS: hold a key, speak, and polished text appears in any app. | Limited free plan and paid Pro plan; desktop app. |
+| [Speakmac](https://www.speakmac.app/) | Wispr Flow-like dictation completely on-device for macOS (Apple Silicon & Intel, macOS 14+), with no manual model picking; works in Claude Code, Cursor, and any Mac app, plus bot-free local meeting transcription. | Mac 本地离线听写与无机器人会议转录，开箱即用无需手动选模型；30 次免费试用（无需注册），买断制 $29/1台 Mac / One-time license ($29), no subscription |
 
 ---
 
