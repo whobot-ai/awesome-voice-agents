@@ -105,6 +105,7 @@ Add WeChat | 添加江树微信: **1796060717**
 | [ThunderPhone](https://thunderphone.com) | Phone-agent platform with an OpenAI-Realtime-compatible speech-to-speech API: 47 languages, telephony and phone numbers built in, tool calling, official Pipecat and LiveKit Agents plugins. | 电话 AI Agent 平台，兼容 OpenAI Realtime 协议的语音到语音 API，47 种语言，内置电话线路与号码，提供 Pipecat / LiveKit Agents 官方插件 |
 | [SwiftCall](https://swiftcall.org/ai-agents) | AI agents for small businesses: a phone agent that handles inbound calls and qualification, plus booking, CRM follow-up, social posting and back-office agents. Live demo line at swiftcall.org/call-an-ai. | 面向小企业的 AI 电话接待与多用途 Agent；美国伊利诺伊州 |
 | [ERIUS PHONE](https://eriusphone.com/ai-agents/) | Persistent cloud Android phones for AI agents over HTTP and MCP, with one-to-one voice and video calls. Early access, by invitation. | 面向 AI Agent 的持久云端 Android 手机，支持 HTTP、MCP 及一对一语音和视频通话；早期访问，仅限邀请。（机器翻译 / machine-translated） |
+| [Callbook](https://getcallbook.com) | AI receptionist for home-service businesses (plumbing, HVAC, electrical, garage door): answers inbound calls in English or Spanish, asks trade-specific intake questions, books jobs into the schedule and texts the caller a confirmation. Live demo line (904) 799-5138. | 面向家庭服务企业的 AI 电话前台：英语或西班牙语接听，按行业提问，预约排入日程并短信确认；美国佛罗里达州 |
 ---
 
 ## VAD (Voice Activity Detection) | 语音活动检测
