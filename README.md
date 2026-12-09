@@ -128,6 +128,7 @@ VAD 是识别音频流中是否存在人声的关键技术，用于过滤静音�
 |------|-------|-------------|-------|
 | [Krisp AI](https://krisp.ai/) | - | AI-powered background voice and noise cancellation. Krisp Server SDK for voice agents. | 显著改善 VAD 准确性，减少误触发 |
 | [VoxLock](https://github.com/arbazsiddiqui/voxlock) | ![GitHub Repo stars](https://badgen.net/github/stars/arbazsiddiqui/voxlock) | Open-source voice isolation for voice agents: keeps the caller's voice and removes other voices in the room before STT. 27M parameters, streams on CPU with 24 ms algorithmic latency, works as a Pipecat audio filter and in the browser via onnxruntime-web. | 开源目标说话人提取，作者在 Krisp 人声分离测试集上报告 WER 4.95%（265 个样本） |
+| [Nearfield](https://github.com/Ground-State-Foundry/nearfield) | ![GitHub Repo stars](https://badgen.net/github/stars/Ground-State-Foundry/nearfield) | Real-time caller voice isolation: keeps the voice nearest the mic, removes noise and background talkers. 2.5 MB ONNX, 48 ms, CPU real time, drop-in Pipecat filter. 4.99% WER on a public 265-recording voice-isolation benchmark. Apache-2.0. | 开源实时近讲人声分离，去除噪声与背景说话人，CPU 实时，可直接接入 Pipecat |
 
 ---
 
@@ -347,6 +348,7 @@ Talk to (and be talked to by) AI coding assistants like Claude Code, Cursor and 
 | [CallForMe](https://callforme.tel) | Hosted | Remote MCP server (`https://callforme.tel/mcp`, OAuth) that lets Claude, ChatGPT, Cursor or any MCP agent phone a business: works phone menus, waits on hold, asks the agent mid-call, returns transcript + answers. Paid per answered call; free demo line. | 让 Agent 替你给商家打电话（询价、订位、取消、排队等待），通话中可回问 Agent，返回通话记录与结构化答案 |
 | [Speakvora MCP](https://speakvora.com/guides/connect-speakvora-mcp-to-claude-code-and-cursor) | Hosted | Remote MCP server (`https://speakvora.com/api/mcp`, API key in a header) with three tools: `speak` (text to speech), `list_voices`, and `search_phrases` over a library of ready-made industry phrases. Pay-per-character API with a free allowance. | 托管的远程 MCP 服务（需 API key），提供 speak、list_voices、search_phrases 三个工具；按字符计费，提供有限免费额度 |
 | [/call-me](https://github.com/radres/call-me) | ![GitHub Repo stars](https://badgen.net/github/stars/radres/call-me) | Remote MCP server (`https://callmemcp.com/mcp`, no auth) that lets Claude Code, Codex, Gemini CLI, Cursor or any MCP agent ring your iPhone or Android phone, speak its question and return your spoken answer as text; the line can stay open for a back-and-forth, and it can text you instead. 90+ languages. Requires the /call-me phone app and its subscription. | Agent 卡住时直接给你的 iPhone 或 Android 手机打电话，读出问题并把你的语音回答转成文字带回；支持多轮通话和短信，90+ 种语言；需配套 App 及订阅 |
+| [Ground State Foundry](https://groundstatefoundry.com/skills) | Hosted | Remote MCP server (`https://api.groundstatefoundry.com/mcp`, no auth) plus agent skill: gives a coding agent the guide, live prices and client scripts to connect real-time voice APIs (accent conversion, voice isolation, 48 kHz upscaling, two-way call translation) to Twilio, Telnyx, Plivo, Vonage, Exotel, Asterisk, FreeSWITCH or Pipecat. Pay per minute, free credit at sign-up. | 让编程 Agent 接入实时语音 API（口音转换、人声分离、通话实时翻译）到各类电话系统的远程 MCP + Skill |
 
 ### Coding Agent Voice Tools | 编程 Agent 语音工具
 
