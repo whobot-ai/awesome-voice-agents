@@ -281,6 +281,7 @@ OpenAI Whisper is the most powerful open-source speech recognition model, but do
 | [Lokutor](https://lokutor.com/) | Hosted real-time TTS API for voice agents, with WebSocket streaming and Python / JavaScript SDKs. [Docs](https://docs.lokutor.com/) | 商业托管语音合成 API，支持 WebSocket 流式传输；需账号及预付余额 |
 | [SuperClonica Speech API](https://superclonica.com/en/speech-api) | REST TTS with limited free usage and paid plans, multiple languages, ogg/mp3/wav, streamed output, and stock and community voices. [Examples](https://github.com/superclonica/free-tts-api) | 提供有限免费额度与付费套餐的多语言 TTS API，支持流式输出、多种音频格式及预设和社区声音 |
 | [Giggy.ai](https://giggy.ai/) | Multilingual speech API offering text-to-speech and recorded-audio transcription, with batch and streaming endpoints. | 商业语音 API，可作语音 Agent 的输入与输出层；有限免费能力，流式服务按套餐计费 |
+| [Magic Hour](https://magichour.ai/products/ai-voice-generator) | Hosted AI voice generator and voice cloning platform with REST API and official SDKs for text-to-speech workflows. [API Docs](https://docs.magichour.ai/api-reference/audio-projects/ai-voice-generator) | 商业托管 AI 语音生成与声音克隆平台，提供网页端、REST API 与官方 SDK，含免费额度及付费套餐 |
 
 ---
 
