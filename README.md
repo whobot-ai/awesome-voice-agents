@@ -211,6 +211,7 @@ OpenAI Whisper is the most powerful open-source speech recognition model, but do
 | [Gradium](https://gradium.ai/) | Streaming STT with built-in semantic VAD. End-of-turn probabilities every 80ms for voice agents. | 流式 STT，内置语义 VAD，80ms 话末概率 |
 | [Palatine Speech](https://speech.palatine.ru/) | Cloud speech API for transcription, speaker diarization, sentiment analysis, and AI summarization, with an OpenAI-compatible transcription endpoint. | 云端语音 API，支持转录、说话人分离、情感分析和 AI 摘要 |
 | [Velma Transcribe (Modulate)](https://www.modulate.ai/api/speech-to-text) | Batch and streaming speech-to-text API with diarization, emotion and accent detection. Commercial hosted API. | 商业托管的批量与流式语音识别 API，内置说话人分离、情绪与口音检测 |
+| [60db Garuda](https://60db.ai/speech-to-text) | Real-time and file speech-to-text across 40+ languages over WebSocket and REST. | 商业实时与文件转录 API，支持 40+ 种语言 |
 
 ---
 
@@ -281,6 +282,7 @@ OpenAI Whisper is the most powerful open-source speech recognition model, but do
 | [Lokutor](https://lokutor.com/) | Hosted real-time TTS API for voice agents, with WebSocket streaming and Python / JavaScript SDKs. [Docs](https://docs.lokutor.com/) | 商业托管语音合成 API，支持 WebSocket 流式传输；需账号及预付余额 |
 | [SuperClonica Speech API](https://superclonica.com/en/speech-api) | REST TTS with limited free usage and paid plans, multiple languages, ogg/mp3/wav, streamed output, and stock and community voices. [Examples](https://github.com/superclonica/free-tts-api) | 提供有限免费额度与付费套餐的多语言 TTS API，支持流式输出、多种音频格式及预设和社区声音 |
 | [Giggy.ai](https://giggy.ai/) | Multilingual speech API offering text-to-speech and recorded-audio transcription, with batch and streaming endpoints. | 商业语音 API，可作语音 Agent 的输入与输出层；有限免费能力，流式服务按套餐计费 |
+| [60db Kaak](https://60db.ai/text-to-speech) | Streaming TTS API with 500+ voices in 30 languages and voice cloning; free plan with 3,000 credits. | 流式 TTS API，30 种语言，500+ 音色，支持声音克隆 |
 
 ---
 
