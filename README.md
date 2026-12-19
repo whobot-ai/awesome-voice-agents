@@ -105,6 +105,7 @@ Add WeChat | 添加江树微信: **1796060717**
 | [ThunderPhone](https://thunderphone.com) | Phone-agent platform with an OpenAI-Realtime-compatible speech-to-speech API: 47 languages, telephony and phone numbers built in, tool calling, official Pipecat and LiveKit Agents plugins. | 电话 AI Agent 平台，兼容 OpenAI Realtime 协议的语音到语音 API，47 种语言，内置电话线路与号码，提供 Pipecat / LiveKit Agents 官方插件 |
 | [SwiftCall](https://swiftcall.org/ai-agents) | AI agents for small businesses: a phone agent that handles inbound calls and qualification, plus booking, CRM follow-up, social posting and back-office agents. Live demo line at swiftcall.org/call-an-ai. | 面向小企业的 AI 电话接待与多用途 Agent；美国伊利诺伊州 |
 | [ERIUS PHONE](https://eriusphone.com/ai-agents/) | Persistent cloud Android phones for AI agents over HTTP and MCP, with one-to-one voice and video calls. Early access, by invitation. | 面向 AI Agent 的持久云端 Android 手机，支持 HTTP、MCP 及一对一语音和视频通话；早期访问，仅限邀请。（机器翻译 / machine-translated） |
+| [PTALK](https://en.ptalkai.com/) | Multilingual AI voice hardware OEM/ODM platform and smart devices (interactive AI companions, museum guides, Yibobo 4G AI Pocket Translator). | 专注 AI 语音智能硬件软硬一体方案与「对话千年」AI 陪伴手办，覆盖 AI 玩具、文旅导览讲解器与多语种语音设备（中文站：[www.ptalkai.com](https://www.ptalkai.com/)） |
 ---
 
 ## VAD (Voice Activity Detection) | 语音活动检测
