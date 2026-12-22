@@ -281,6 +281,7 @@ OpenAI Whisper is the most powerful open-source speech recognition model, but do
 | [Lokutor](https://lokutor.com/) | Hosted real-time TTS API for voice agents, with WebSocket streaming and Python / JavaScript SDKs. [Docs](https://docs.lokutor.com/) | 商业托管语音合成 API，支持 WebSocket 流式传输；需账号及预付余额 |
 | [SuperClonica Speech API](https://superclonica.com/en/speech-api) | REST TTS with limited free usage and paid plans, multiple languages, ogg/mp3/wav, streamed output, and stock and community voices. [Examples](https://github.com/superclonica/free-tts-api) | 提供有限免费额度与付费套餐的多语言 TTS API，支持流式输出、多种音频格式及预设和社区声音 |
 | [Giggy.ai](https://giggy.ai/) | Multilingual speech API offering text-to-speech and recorded-audio transcription, with batch and streaming endpoints. | 商业语音 API，可作语音 Agent 的输入与输出层；有限免费能力，流式服务按套餐计费 |
+| [Veselo](https://veselo.ai/models) | Unified OpenAI-compatible speech API offering 45 TTS models (ElevenLabs, Fish Audio, Cartesia, MiniMax, OpenAI TTS, Gemini TTS, Amazon Polly) and 21 STT models (Whisper, Deepgram Nova-3, AssemblyAI, Scribe), plus a remote MCP server (`https://veselo.ai/mcp`), CLI (`npx veselo-ai`), and TypeScript/Go/PHP SDKs. [Docs](https://github.com/KOLAYDER69/veselo-ai) | 聚合 45 款 TTS 与 21 款 STT 模型的 OpenAI 兼容语音 API，附远程 MCP 服务、CLI 与多语言 SDK；预付卢布余额 |
 
 ---
 
