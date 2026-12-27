@@ -105,6 +105,7 @@ Add WeChat | 添加江树微信: **1796060717**
 | [ThunderPhone](https://thunderphone.com) | Phone-agent platform with an OpenAI-Realtime-compatible speech-to-speech API: 47 languages, telephony and phone numbers built in, tool calling, official Pipecat and LiveKit Agents plugins. | 电话 AI Agent 平台，兼容 OpenAI Realtime 协议的语音到语音 API，47 种语言，内置电话线路与号码，提供 Pipecat / LiveKit Agents 官方插件 |
 | [SwiftCall](https://swiftcall.org/ai-agents) | AI agents for small businesses: a phone agent that handles inbound calls and qualification, plus booking, CRM follow-up, social posting and back-office agents. Live demo line at swiftcall.org/call-an-ai. | 面向小企业的 AI 电话接待与多用途 Agent；美国伊利诺伊州 |
 | [ERIUS PHONE](https://eriusphone.com/ai-agents/) | Persistent cloud Android phones for AI agents over HTTP and MCP, with one-to-one voice and video calls. Early access, by invitation. | 面向 AI Agent 的持久云端 Android 手机，支持 HTTP、MCP 及一对一语音和视频通话；早期访问，仅限邀请。（机器翻译 / machine-translated） |
+| [CXRove](https://www.cxrove.com/) | 24/7 AI voice receptionists and omnichannel support agents (phone, web chat, SMS, WhatsApp, email) with grounded knowledge-base actions, HIPAA-Ready/SOC 2-Aligned controls, live demo line (+1 865-625-1606), MCP 2025-03-26, and A2A 0.2.5. | 面向企业的 24/7 AI 语音前台与全渠道客服平台（电话、网页聊天、短信、WhatsApp、邮件），支持知识库检索执行、HIPAA-Ready/SOC 2-Aligned 合规控制、MCP 2025-03-26 与 A2A 0.2.5；$499/月每并发 Agent 席位（含 500 共享额度，无按人头座位费）。 |
 ---
 
 ## VAD (Voice Activity Detection) | 语音活动检测
