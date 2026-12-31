@@ -372,6 +372,7 @@ Talk to (and be talked to by) AI coding assistants like Claude Code, Cursor and 
 
 | Name | Description | Notes |
 |------|-------------|-------|
+| [DictaFlow](https://dictaflow.io) | Hold-to-talk dictation for Windows, macOS, iOS, and Android; Windows Typing Mode is designed for Citrix and RDP. | 支持按键听写；Pro 在受支持的设备上可离线转录，AI 润色需要联网。 |
 | [Wispr Flow](https://wisprflow.ai/) | Cloud AI dictation (Mac/Win/iOS/Android), auto-edits filler/grammar; dedicated Cursor & Windsurf extensions to tag files/run commands by voice. | 开发者最热门 AI 听写，深度集成 Cursor/Windsurf |
 | [superwhisper](https://superwhisper.com/) | Mac-only, privacy-first dictation running Whisper fully on-device; system-wide. | Mac 本地 Whisper 听写，隐私优先，离线可用 |
 | [Swifly](https://www.swifly.me/) | Cloud AI dictation and voice typing for macOS, Windows, and iPhone, with rewriting, translation, a personal dictionary, and reusable snippets. | Free Basic and paid plans; internet required; features vary by platform. |
